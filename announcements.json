@@ -20,7 +20,7 @@
     {
       "id": "2026-11-26-extension-support",
       "type": "information",
-      "title": "Extension Support",
+      "title": "Extension Support(V1.3.0)",
       "body": "Ataraxia now supports extension! Woohoo!",
       "publishedAt": "2026-11-26T07:42:48Z",
       "minimumVersion": "1.3.0",
