@@ -12,14 +12,14 @@
     {
       "id": "2026-11-26-v1-2-1-124",
       "type": "information",
-      "title": "V1.3.0(126)",
-      "body": "Please make sure you have updated to V1.3.0(126) for best experience.",
+      "title": "V1.3.1(130)",
+      "body": "Two bugs have been identified and fixed:\n\n-When pages are zoomed in, using the card-switching gesture will also trigger horizontal scrolling on the webpage.\n-Tabs fail to arrange when users drag them.\n\nPLEASE MAKE SURE YOY UPDATE",
       "publishedAt": "2026-11-26T06:29:20Z",
       "dismissible": true
     },
     {
       "id": "2026-11-26-extension-support",
-      "type": "release",
+      "type": "information",
       "title": "Extension Support",
       "body": "Ataraxia now supports extension! Woohoo!",
       "publishedAt": "2026-11-26T07:42:48Z",
