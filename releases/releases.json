@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "version": "1.4.0",
+      "build": "130",
+      "date": "2026-11-29",
+      "title": "Ataraxia 1.4.0",
+      "summary": "Rearrange cards from the Tab Rail, find text on any page, and make the Start Page your own — with a smoother profile switch and quieter menus.",
+      "notes": [
+        {
+          "lead": "Reorder cards from the Tab Rail.",
+          "text": "Press and drag a favicon to a new place; the Spatial Canvas follows. Pages keep their state, scroll position, zoom and history, and the order is kept per profile across restarts."
+        },
+        {
+          "lead": "Find on Page (⌘F).",
+          "text": "Searches the active card as you type; Return / ⇧Return or ⌘G / ⇧⌘G move between matches, Escape closes it."
+        },
+        {
+          "lead": "Customizable Start Page shortcuts",
+          "text": "(the Customize Shortcuts button beside them, or Settings → Start Page): rename, add, remove and reorder them, per profile; Restore Defaults brings back the standard set. Release Notes is a new default shortcut, and its page is named “Release Notes” in the address capsule."
+        },
+        {
+          "lead": "Smoother profile switching.",
+          "text": "Moving between profiles is now a symmetric vertical push in both directions."
+        },
+        {
+          "text": "Horizontal swipes in the lower part of the window move only the Spatial Canvas; a zoomed-in page underneath no longer scrolls along."
+        },
+        {
+          "text": "Long announcements no longer overlap the Start Page shortcuts in smaller windows; long messages scroll."
+        },
+        {
+          "text": "Simpler menus: the card’s More menu and the Hub no longer repeat commands that are on the card itself. Fill Password is now in the Edit menu (⇧⌘A)."
+        },
+        {
+          "text": "Cards sit slightly closer together."
+        }
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "build": "127",
+      "date": "2026-11-26",
+      "title": "Ataraxia 1.3.0",
+      "summary": "Web Extensions: install recommended extensions directly or your own from a file, separately for each profile, with access to websites only where you allow it.",
+      "notes": [
+        {
+          "lead": "Web Extensions.",
+          "text": "Settings → Extensions: install recommended extensions directly, or Manifest V2/V3 extensions from a folder or .zip (Install from File…). Each profile has its own extensions, settings and extension data. Extension actions are in each card’s More (…) menu."
+        },
+        {
+          "lead": "Recommended Extensions",
+          "text": ", downloaded from their publishers’ own GitHub releases and checked against reviewed checksums: uBlock Origin Lite 2026.1124.1811, Dark Reader 4.9.135, Immersive Translate 1.35.4 (partly works: translate with ⌥A after allowing it on websites; features that need its Safari app aren’t available)."
+        },
+        {
+          "lead": "Your choice of websites.",
+          "text": "An extension can read or change a website only after you allow it there; you can take that back at any time. An extension allowed on a site can read that page, including a password you fill in."
+        },
+        {
+          "text": "Extensions can’t reach the Password Manager, and can’t message other apps (native messaging isn’t supported). Extension stores (Chrome Web Store, Firefox Add-ons, App Store) aren’t supported, and extensions aren’t updated automatically."
+        }
+      ]
+    },
+    {
+      "version": "1.2.1",
+      "build": "124",
+      "date": "2026-11-26",
+      "title": "Ataraxia 1.2.1",
+      "summary": "Customize the Light Tunnel in Settings → Appearance, a refined default look, and announcements that arrive sooner.",
+      "notes": [
+        {
+          "text": "Settings → Appearance → Customize Light Tunnel 3.0: adjust card corners, feather, underlay, spill, page size, sampling and smoothing. Changes apply immediately and are kept across restarts and updates; Restore Defaults returns to the approved look."
+        },
+        {
+          "text": "New default Light Tunnel configuration: 13 pt circular corners, feather exponent 8.00, top feather ratio 0.90, spill 0.85 over 141.5 pt. If you have customized it, your settings are kept."
+        },
+        {
+          "text": "Announcements are checked when Ataraxia starts and every 30 minutes (was every 12 hours)."
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "build": "121",
+      "date": "2026-11-26",
+      "title": "Ataraxia 1.2.0",
+      "summary": "Built-in software updates, signed and verified before anything is installed — and the first external beta.",
+      "notes": [
+        {
+          "text": "Software updates: Ataraxia can now check for and install updates itself (Ataraxia → Check for Updates…, or Settings → General → Software Updates). Every update and the update feed are signed and verified before anything is installed."
+        },
+        {
+          "text": "Card buttons use the regular Liquid Glass material in Standard and Immersive Mode."
+        },
+        {
+          "text": "Announcements can have several lines."
+        },
+        {
+          "text": "The finalized light tunnel and card corners in both modes."
+        },
+        {
+          "text": "The user agreement (version 1.1) now describes the announcement and update requests; you’ll be asked to accept it again."
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "build": "100",
+      "date": "2026-11-25",
+      "title": "Ataraxia 1.0.0",
+      "summary": "The first complete release of the WebKit edition: spatial cards, the Light Tunnel, Liquid Glass, Profile Spaces and the Password Manager.",
+      "notes": [
+        {
+          "text": "Native macOS WebKit browsing."
+        },
+        {
+          "text": "Spatial Cards, horizontal spatial navigation, Free Peek and Pull to Create."
+        },
+        {
+          "text": "Light Tunnel 3 adaptive ambient lighting and a native Liquid Glass interface."
+        },
+        {
+          "text": "Navigation Capsule, Tab Rail and Hub."
+        },
+        {
+          "text": "Independent Profile Spaces, with profile deletion and recovery."
+        },
+        {
+          "text": "Secure Enclave Password Manager with Touch ID authorization and independent encrypted recovery."
+        },
+        {
+          "text": "Native onboarding with an interactive spatial navigation tutorial."
+        },
+        {
+          "text": "Independent Settings and History windows."
+        },
+        {
+          "text": "Online search suggestions (Settings → Search)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ataraxia Release Notes</title>
+<meta name="description" content="What’s new in each release of Ataraxia, the spatial browser for macOS.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="logo.png">
+<style>
+  :root {
+    --bg: #F5F3ED; --surface: #FBFAF6; --ink: #24211D; --muted: #6E675E; --rule: rgba(36, 33, 29, 0.10);
+    --coral: #E8704C; --coral-ink: #B9502F;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171614; --surface: #1F1D1A; --ink: #EDE9E1; --muted: #A39C91; --rule: rgba(237, 233, 225, 0.12);
+            --coral: #EE8463; --coral-ink: #F09A7D; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+  .preview-banner { text-align: center; font-size: 13px; color: var(--coral-ink); margin: -40px 0 32px; }
+  .masthead { text-align: center; margin-bottom: 64px; }
+  .masthead img { width: 80px; height: 80px; border-radius: 18px; }
+  .masthead h1 { font: italic 400 40px/1.15 Baskerville, "Baskerville Old Face", "Iowan Old Style", Georgia, serif;
+                 margin: 20px 0 8px; letter-spacing: 0.2px; }
+  .masthead p { margin: 0; color: var(--muted); font-size: 15px; }
+  .release { background: var(--surface); border: 1px solid var(--rule); border-radius: 20px; padding: 32px 36px; margin: 0 0 24px; }
+  .release header h2 { margin: 0; font-size: 22px; font-weight: 650; letter-spacing: -0.2px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .latest { font-size: 11px; font-weight: 650; letter-spacing: 0.6px; text-transform: uppercase; color: var(--coral-ink);
+            border: 1px solid color-mix(in srgb, var(--coral) 55%, transparent); border-radius: 999px; padding: 2px 9px; }
+  .meta { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; }
+  .overview { font-size: 17px; margin: 18px 0 14px; }
+  .notes ul { margin: 0; padding-left: 1.1em; }
+  .notes li { margin: 0 0 10px; color: var(--ink); }
+  .notes li::marker { color: var(--coral); }
+  .notes strong { font-weight: 620; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; line-height: 1.7; }
+  footer a { color: var(--coral-ink); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 560px) {
+    main { padding: 48px 16px 72px; }
+    .masthead { margin-bottom: 40px; }
+    .masthead h1 { font-size: 32px; }
+    .release { padding: 24px 20px; border-radius: 16px; }
+    .overview { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="masthead">
+    <img src="logo.png" alt="Ataraxia">
+    <h1>Release Notes</h1>
+    <p>What’s new in Ataraxia, the spatial browser for macOS.</p>
+  </div>
+
+
+    <article class="release" id="v1.4.0">
+      <header>
+        <h2>Ataraxia 1.4.0<span class="latest">Latest</span></h2>
+        <p class="meta"><time datetime="2026-11-29">November 29, 2026</time> · Build 130</p>
+      </header>
+      <p class="overview">Rearrange cards from the Tab Rail, find text on any page, and make the Start Page your own — with a smoother profile switch and quieter menus.</p>
+      <div class="notes">
+        <ul>
+          <li><strong>Reorder cards from the Tab Rail.</strong> Press and drag a favicon to a new place; the Spatial Canvas follows. Pages keep their state, scroll position, zoom and history, and the order is kept per profile across restarts.</li>
+          <li><strong>Find on Page (⌘F).</strong> Searches the active card as you type; Return / ⇧Return or ⌘G / ⇧⌘G move between matches, Escape closes it.</li>
+          <li><strong>Customizable Start Page shortcuts</strong> (the Customize Shortcuts button beside them, or Settings → Start Page): rename, add, remove and reorder them, per profile; Restore Defaults brings back the standard set. Release Notes is a new default shortcut, and its page is named “Release Notes” in the address capsule.</li>
+          <li><strong>Smoother profile switching.</strong> Moving between profiles is now a symmetric vertical push in both directions.</li>
+          <li>Horizontal swipes in the lower part of the window move only the Spatial Canvas; a zoomed-in page underneath no longer scrolls along.</li>
+          <li>Long announcements no longer overlap the Start Page shortcuts in smaller windows; long messages scroll.</li>
+          <li>Simpler menus: the card’s More menu and the Hub no longer repeat commands that are on the card itself. Fill Password is now in the Edit menu (⇧⌘A).</li>
+          <li>Cards sit slightly closer together.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="release" id="v1.3.0">
+      <header>
+        <h2>Ataraxia 1.3.0</h2>
+        <p class="meta"><time datetime="2026-11-26">November 26, 2026</time> · Build 127</p>
+      </header>
+      <p class="overview">Web Extensions: install recommended extensions directly or your own from a file, separately for each profile, with access to websites only where you allow it.</p>
+      <div class="notes">
+        <ul>
+          <li><strong>Web Extensions.</strong> Settings → Extensions: install recommended extensions directly, or Manifest V2/V3 extensions from a folder or .zip (Install from File…). Each profile has its own extensions, settings and extension data. Extension actions are in each card’s More (…) menu.</li>
+          <li><strong>Recommended Extensions</strong>, downloaded from their publishers’ own GitHub releases and checked against reviewed checksums: uBlock Origin Lite 2026.1124.1811, Dark Reader 4.9.135, Immersive Translate 1.35.4 (partly works: translate with ⌥A after allowing it on websites; features that need its Safari app aren’t available).</li>
+          <li><strong>Your choice of websites.</strong> An extension can read or change a website only after you allow it there; you can take that back at any time. An extension allowed on a site can read that page, including a password you fill in.</li>
+          <li>Extensions can’t reach the Password Manager, and can’t message other apps (native messaging isn’t supported). Extension stores (Chrome Web Store, Firefox Add-ons, App Store) aren’t supported, and extensions aren’t updated automatically.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="release" id="v1.2.1">
+      <header>
+        <h2>Ataraxia 1.2.1</h2>
+        <p class="meta"><time datetime="2026-11-26">November 26, 2026</time> · Build 124</p>
+      </header>
+      <p class="overview">Customize the Light Tunnel in Settings → Appearance, a refined default look, and announcements that arrive sooner.</p>
+      <div class="notes">
+        <ul>
+          <li>Settings → Appearance → Customize Light Tunnel 3.0: adjust card corners, feather, underlay, spill, page size, sampling and smoothing. Changes apply immediately and are kept across restarts and updates; Restore Defaults returns to the approved look.</li>
+          <li>New default Light Tunnel configuration: 13 pt circular corners, feather exponent 8.00, top feather ratio 0.90, spill 0.85 over 141.5 pt. If you have customized it, your settings are kept.</li>
+          <li>Announcements are checked when Ataraxia starts and every 30 minutes (was every 12 hours).</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="release" id="v1.2.0">
+      <header>
+        <h2>Ataraxia 1.2.0</h2>
+        <p class="meta"><time datetime="2026-11-26">November 26, 2026</time> · Build 121</p>
+      </header>
+      <p class="overview">Built-in software updates, signed and verified before anything is installed — and the first external beta.</p>
+      <div class="notes">
+        <ul>
+          <li>Software updates: Ataraxia can now check for and install updates itself (Ataraxia → Check for Updates…, or Settings → General → Software Updates). Every update and the update feed are signed and verified before anything is installed.</li>
+          <li>Card buttons use the regular Liquid Glass material in Standard and Immersive Mode.</li>
+          <li>Announcements can have several lines.</li>
+          <li>The finalized light tunnel and card corners in both modes.</li>
+          <li>The user agreement (version 1.1) now describes the announcement and update requests; you’ll be asked to accept it again.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="release" id="v1.0.0">
+      <header>
+        <h2>Ataraxia 1.0.0</h2>
+        <p class="meta"><time datetime="2026-11-25">November 25, 2026</time> · Build 100</p>
+      </header>
+      <p class="overview">The first complete release of the WebKit edition: spatial cards, the Light Tunnel, Liquid Glass, Profile Spaces and the Password Manager.</p>
+      <div class="notes">
+        <ul>
+          <li>Native macOS WebKit browsing.</li>
+          <li>Spatial Cards, horizontal spatial navigation, Free Peek and Pull to Create.</li>
+          <li>Light Tunnel 3 adaptive ambient lighting and a native Liquid Glass interface.</li>
+          <li>Navigation Capsule, Tab Rail and Hub.</li>
+          <li>Independent Profile Spaces, with profile deletion and recovery.</li>
+          <li>Secure Enclave Password Manager with Touch ID authorization and independent encrypted recovery.</li>
+          <li>Native onboarding with an interactive spatial navigation tutorial.</li>
+          <li>Independent Settings and History windows.</li>
+          <li>Online search suggestions (Settings → Search).</li>
+        </ul>
+      </div>
+    </article>
+  <footer>
+    Apple Silicon, macOS 26 or later. Releases are signed with an Apple Development certificate and are not notarized by Apple.<br>
+    <a href="https://github.com/William0310/Ataraxia-Releases/releases">Downloads on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
