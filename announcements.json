@@ -16,6 +16,14 @@
       "body": "Use the Customize Page at the top of each card to alter the webpage based on your own preferences!\n\nAtaraxia Team SF",
       "publishedAt": "2026-12-02T20:34:32Z",
       "dismissible": true
+    },
+    {
+      "id": "2026-12-02-support",
+      "type": "information",
+      "title": "Support",
+      "body": "support.wphoto@gmail.com\n\nIf you have feedback or confusion on Ataraxia",
+      "publishedAt": "2026-12-02T23:17:22Z",
+      "dismissible": true
     }
   ]
 }
