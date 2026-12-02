@@ -24,6 +24,14 @@
       "body": "support.wphoto@gmail.com\n\nIf you have feedback or confusion on Ataraxia",
       "publishedAt": "2026-12-02T23:17:22Z",
       "dismissible": true
+    },
+    {
+      "id": "2026-12-02-note",
+      "type": "security",
+      "title": "Note",
+      "body": "Two Issues have been identified, and we are working on fixing them.\n\nATSF",
+      "publishedAt": "2026-12-02T23:43:57Z",
+      "dismissible": true
     }
   ]
 }
