@@ -10,13 +10,11 @@
       "dismissible": true
     },
     {
-      "id": "2026-11-26-v1-2-1-124",
-      "type": "information",
-      "title": "V1.4.0(128)",
-      "body": "Several bugs have been identified and fixed. Several new functions have been added.\n\nCheck out details about this update using the release notes button once you finish updating.",
-      "publishedAt": "2026-11-30T06:29:20Z",
-      "minimumVersion": "1.2.1",
-      "maximumVersion": "1.5.0",
+      "id": "2026-12-02-customize-page",
+      "type": "release",
+      "title": "Customize Page",
+      "body": "Use the Customize Page at the top bar of each card to remove and alter the webpage based on your own preference!\n\nDec 2, 2026\nAtaraxia Team SF",
+      "publishedAt": "2026-12-02T20:34:32Z",
       "dismissible": true
     }
   ]
