@@ -28,8 +28,8 @@
     {
       "id": "2026-12-02-note",
       "type": "security",
-      "title": "Note",
-      "body": "Two Issues have been identified, and we are working on fixing them.\n\nATSF",
+      "title": "Ataraxia Hub Bug in V1.5.1",
+      "body": "We've identified an issue and are working to fix it.\n\nATSF",
       "publishedAt": "2026-12-02T23:43:57Z",
       "dismissible": true
     }
