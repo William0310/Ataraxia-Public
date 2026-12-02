@@ -2,6 +2,43 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.5.0",
+      "build": "133",
+      "date": "2026-12-02",
+      "title": "Ataraxia 1.5.0",
+      "summary": "Customize Page hides parts of websites and changes how they look; Ataraxia can be your default browser; a simpler card toolbar with a bookmark star; cards resize from both edges.",
+      "notes": [
+        {
+          "lead": "Customize Page.",
+          "text": "The new Customize Page button in each card’s toolbar hides parts of a website (point at an element and click; ↑ ↓ choose a larger or smaller one; Esc to finish) or changes how it looks: Original, Light or Dark theme, font, text size, weight, line height, and background, text, link and accent colors. Changes show at once and can be undone, turned off or reset. Ataraxia remembers them for that website in that profile; other websites and profiles are unaffected. Sign-in and payment fields are never hidden. Settings → Profiles lists the customized websites of the profile in front."
+        },
+        {
+          "lead": "Bookmark star.",
+          "text": "A star at the end of the address capsule bookmarks the card’s page; a filled star edits or removes the bookmark. ⌘D and the Bookmarks manager in Ataraxia Hub work as before."
+        },
+        {
+          "lead": "Simpler More menu.",
+          "text": "Copy Address and Open in New Card have been removed from it."
+        },
+        {
+          "lead": "Resizing cards.",
+          "text": "A card can now be resized from its left edge too, and both handles appear from a wider area near the edge, so they are easier to reach."
+        },
+        {
+          "lead": "Default web browser.",
+          "text": "Ataraxia now appears in System Settings → Desktop & Dock → Default web browser. Settings → General shows whether it is your default, with a Make Default… button that macOS asks you to confirm. Ataraxia never changes this on its own and never asks at launch."
+        },
+        {
+          "lead": "Links from other apps",
+          "text": "open as new cards next to the active one, in the profile in front, without replacing any page. An empty Start Page card in front is used instead of adding another card. Several links open in order, and links that arrive while Ataraxia starts open once your cards are restored. Only web addresses (http and https) and local HTML files are accepted."
+        },
+        {
+          "lead": "⌘N",
+          "text": "now opens a new card too, like ⌘T (File → New Card)."
+        }
+      ]
+    },
+    {
       "version": "1.4.0",
       "build": "130",
       "date": "2026-11-29",
