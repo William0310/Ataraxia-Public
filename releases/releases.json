@@ -10,11 +10,11 @@
       "notes": [
         {
           "lead": "Links for other apps.",
-          "text": "Ataraxia now can open an external app upon website's request."
+          "text": "Ataraxia can now open an external app upon a website's request."
         },
         {
           "lead": "Minor Tweaking of the Hub button.",
-          "text": "While a download is running, and for 15 seconds after one finishes, the Hub button opens Downloads directly; ← Ataraxia Hub goes back to the menu. Otherwise it opens the Hub menu as before. Nothing opens by itself."
+          "text": "While a download is running, and for 15 seconds after one finishes, the Hub button opens Downloads directly; ← Ataraxia Hub goes back to the menu. Otherwise, it opens the Hub menu as before. Nothing opens by itself."
         }
       ]
     },
