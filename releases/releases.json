@@ -10,7 +10,7 @@
       "notes": [
         {
           "lead": "Links for other apps.",
-          "text": "When a website asks to open another app (for example “Launch Meeting” on a Zoom page, or links for Microsoft Teams, Slack, Spotify, Mail or FaceTime), Ataraxia asks first in a sheet that names the website and the app macOS uses for that link, with the app’s icon. Open hands the link to that app; Cancel does nothing. The page, the card, the profile and Immersive mode stay as they are, and no empty card is left behind. If no app on your Mac opens the link, Ataraxia says so. Frames from other websites inside a page cannot ask, and a page that repeats the request is asked about only once."
+          "text": "Ataraxia now can open an external app upon website's request."
         },
         {
           "lead": "Minor Tweaking of the Hub button.",
