@@ -28,9 +28,17 @@
     {
       "id": "2026-12-02-note",
       "type": "security",
-      "title": "Ataraxia Hub Bug in V1.5.1",
+      "title": "Refresh Button Bug in V1.6.0",
       "body": "We've identified an issue and are working to fix it.\n\nATSF",
-      "publishedAt": "2026-12-02T23:43:57Z",
+      "publishedAt": "2026-12-03T23:43:57Z",
+      "dismissible": true
+    },
+    {
+      "id": "2026-12-04-enjoy-the-new-look",
+      "type": "release",
+      "title": "Enjoy The New Look!",
+      "body": "Enjoy the brand new UI redesign and refinement of Ataraxia!\n\n*Check release note for additional info.*",
+      "publishedAt": "2026-12-04T17:29:21Z",
       "dismissible": true
     }
   ]
