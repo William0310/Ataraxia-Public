@@ -37,8 +37,9 @@
       "id": "2026-12-04-enjoy-the-new-look",
       "type": "release",
       "title": "Enjoy The New Look!",
-      "body": "Enjoy the brand new UI redesign and refinement of Ataraxia!\n\n*Check release note for additional info.*",
+      "body": "Enjoy the brand new UI redesign and refinement of Ataraxia! (V1.6.0)\n\n*Check release note for additional info.*",
       "publishedAt": "2026-12-04T17:29:21Z",
+      "minimumVersion": "1.5.1",
       "dismissible": true
     }
   ]
