@@ -23,14 +23,6 @@
         {
           "lead": "Print and Save as PDF.",
           "text": "File → Print… (⌘P) prints the page in the active card — without the Rail, the card controls or the canvas — using the page’s own print layout. Choose PDF → Save as PDF in the print sheet to keep a copy."
-        },
-        {
-          "lead": "Not in this release: Picture in Picture.",
-          "text": "The web engine Ataraxia uses on macOS doesn’t let web pages open Picture in Picture, so a site’s Picture in Picture button won’t open a floating video. Full-screen video works as before."
-        },
-        {
-          "lead": "Refresh icon.",
-          "text": "The Reload arrow has a slightly larger, more open head that reads clearly at toolbar size."
         }
       ]
     },
