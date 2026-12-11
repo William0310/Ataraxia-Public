@@ -6,15 +6,16 @@
 <title>Ataraxia Release Notes</title>
 <meta name="description" content="What’s new in each release of Ataraxia, the spatial browser for macOS.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="ataraxia-forest-logo.png">
 <style>
+  /* Ataraxia's Deep Forest brand tokens (Sources/App/BrandTokens.swift). */
   :root {
-    --bg: #F5F3ED; --surface: #FBFAF6; --ink: #24211D; --muted: #6E675E; --rule: rgba(36, 33, 29, 0.10);
-    --coral: #E8704C; --coral-ink: #B9502F;
+    --bg: #F3F2EB; --surface: color-mix(in srgb, #F3F2EB 40%, #FFFFFF); --ink: #172B25; --muted: #4C6D61;
+    --rule: rgba(23, 43, 37, 0.10); --accent: #527468; --accent-ink: #193E35; --tile: #F3F2EB;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #171614; --surface: #1F1D1A; --ink: #EDE9E1; --muted: #A39C91; --rule: rgba(237, 233, 225, 0.12);
-            --coral: #EE8463; --coral-ink: #F09A7D; }
+    :root { --bg: #172B25; --surface: color-mix(in srgb, #254139 55%, #172B25); --ink: #E7EBDF; --muted: #A7BEB1;
+            --rule: rgba(231, 235, 223, 0.12); --accent: #A7C4B5; --accent-ink: #A7C4B5; }
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -22,21 +23,22 @@
          font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
          -webkit-font-smoothing: antialiased; }
   main { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
-  .preview-banner { text-align: center; font-size: 13px; color: var(--coral-ink); margin: -40px 0 32px; }
+  .preview-banner { text-align: center; font-size: 13px; color: var(--accent-ink); margin: -40px 0 32px; }
   .masthead { text-align: center; margin-bottom: 64px; }
-  .masthead img { width: 80px; height: 80px; border-radius: 18px; }
+  /* The flat logo exactly as supplied (on its own ivory), as a tile in both appearances. */
+  .masthead img { width: 80px; height: 80px; border-radius: 18px; background: var(--tile); }
   .masthead h1 { font: italic 400 40px/1.15 Baskerville, "Baskerville Old Face", "Iowan Old Style", Georgia, serif;
                  margin: 20px 0 8px; letter-spacing: 0.2px; }
   .masthead p { margin: 0; color: var(--muted); font-size: 15px; }
   .release { background: var(--surface); border: 1px solid var(--rule); border-radius: 20px; padding: 32px 36px; margin: 0 0 24px; }
   .release header h2 { margin: 0; font-size: 22px; font-weight: 650; letter-spacing: -0.2px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .latest { font-size: 11px; font-weight: 650; letter-spacing: 0.6px; text-transform: uppercase; color: var(--coral-ink);
-            border: 1px solid color-mix(in srgb, var(--coral) 55%, transparent); border-radius: 999px; padding: 2px 9px; }
+  .latest { font-size: 11px; font-weight: 650; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent-ink);
+            border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 999px; padding: 2px 9px; }
   .meta { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; }
   .overview { font-size: 17px; margin: 18px 0 14px; }
   .notes ul { margin: 0; padding-left: 1.1em; }
   .notes li { margin: 0 0 10px; color: var(--ink); }
-  .notes li::marker { color: var(--coral); }
+  .notes li::marker { color: var(--accent); }
   .notes strong { font-weight: 620; }
   footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; line-height: 1.7; }
   @media (max-width: 560px) {
@@ -51,15 +53,34 @@
 <body>
 <main>
   <div class="masthead">
-    <img src="logo.png" alt="Ataraxia">
+    <img src="ataraxia-forest-logo.png" alt="Ataraxia">
     <h1>Release Notes</h1>
     <p>What’s new in Ataraxia, the spatial browser for macOS.</p>
   </div>
 
 
+    <article class="release" id="v1.8.0">
+      <header>
+        <h2>Ataraxia 1.8.0<span class="latest">Latest</span></h2>
+        <p class="meta"><time datetime="2026-12-11">December 11, 2026</time> · Build 157</p>
+      </header>
+      <p class="overview">A refined Deep Forest look, and two Spatial Appearance styles — Amorphous and Emphasize — with adjustable card spacing.</p>
+      <div class="notes">
+        <ul>
+          <li><strong>Deep Forest.</strong> Ataraxia has a refined visual identity: calm Deep Forest greens across the canvas, controls, selection and Settings, a new app icon and a new Start Page logo. In Dark Appearance the canvas turns a deep forest green.</li>
+          <li><strong>Two Spatial Appearance styles.</strong> Settings → Appearance → Spatial Appearance now offers two distinct ways to present webpages. Amorphous softly blends webpages into their surrounding space — the Light Tunnel look of earlier versions. Emphasize elevates webpages with soft shadows and ambient lighting. Emphasize is the starting style for new installations; if you used an earlier version, Ataraxia keeps the Amorphous look you had until you choose otherwise.</li>
+          <li><strong>Shadows and ambient light.</strong> In Emphasize each webpage rests above the canvas on a soft shadow, with a gentle multicolour light rising from the bottom of the window. Light and Dark Appearance each have their own shadow settings.</li>
+          <li><strong>Card Spacing.</strong> Settings → Appearance → Card Spacing sets the distance between neighbouring webpages, from 0 to 480 points. Automatic, the default, follows the window width as before.</li>
+          <li><strong>Simpler appearance settings.</strong> Appearance now offers System, Light or Dark for the whole app — websites that support it follow the same choice — then the Spatial Appearance style and its own options. Immersive Mode has been retired: every window uses the canvas.</li>
+          <li><strong>Transparent Start Page.</strong> The Start Page no longer sits on a separate sheet: its logo and shortcuts rest directly on the canvas.</li>
+          <li><strong>Profile switching.</strong> Switching profiles now lays the cards out once instead of twice.</li>
+        </ul>
+      </div>
+    </article>
+
     <article class="release" id="v1.7.1">
       <header>
-        <h2>Ataraxia 1.7.1<span class="latest">Latest</span></h2>
+        <h2>Ataraxia 1.7.1</h2>
         <p class="meta"><time datetime="2026-12-10">December 10, 2026</time> · Build 144</p>
       </header>
       <p class="overview">Bug Fixes</p>
