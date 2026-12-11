@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.9.0",
+      "build": "162",
+      "date": "2026-12-11",
+      "title": "Ataraxia 1.9.0",
+      "summary": "Introducing Elevated, a softly sculpted new Spatial Appearance, and seven new ambient lighting colours.",
+      "notes": [
+        {
+          "lead": "Introducing Elevated.",
+          "text": "A new Spatial Appearance that gives webpages a softly sculpted, raised surface with subtle directional shadows. Choose it in Settings → Appearance → Spatial Appearance, beside Amorphous and Emphasize."
+        },
+        {
+          "lead": "More ways to personalize your space.",
+          "text": "Ambient lighting now comes in seven new colours — red, orange, yellow, green, cyan, blue and purple — as well as the existing RGB effect, or it can be turned off entirely. Amorphous and Emphasize each remember their own choice."
+        }
+      ]
+    },
+    {
       "version": "1.8.0",
       "build": "157",
       "date": "2026-12-11",
