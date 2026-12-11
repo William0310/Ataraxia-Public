@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.10.0",
+      "build": "167",
+      "date": "2026-12-11",
+      "title": "Ataraxia 1.10.0",
+      "summary": "Introducing Floating Tray: move files effortlessly between webpages, plus a more connected download experience.",
+      "notes": [
+        {
+          "lead": "Introducing Floating Tray.",
+          "text": "Move files effortlessly between webpages. Collect downloads, images and documents in a floating workspace, then drag them directly into another webpage without leaving Ataraxia. Floating Tray features native Liquid Glass with an internal chromatic effect and is available directly from Ataraxia Hub."
+        },
+        {
+          "lead": "A more connected download experience.",
+          "text": "When a download starts, a notification beside the Downloads button asks whether to add the file to Floating Tray; the file is added only if you choose Yes within 15 seconds. A new spatial animation guides each download toward the Downloads manager (it is replaced by a simple highlight when Reduce Motion is on)."
+        },
+        {
+          "lead": "Refined spatial layout.",
+          "text": "In Emphasize and Elevated, the browser controls now sit closer to the webpage, while the Spatial Canvas layout, page sizes and card spacing stay exactly as before."
+        },
+        {
+          "lead": "Interaction improvements.",
+          "text": "Floating Tray follows the pointer precisely while you move it, stays inside the window, and welcomes new files with a gentle animation."
+        }
+      ]
+    },
+    {
       "version": "1.9.0",
       "build": "162",
       "date": "2026-12-11",
