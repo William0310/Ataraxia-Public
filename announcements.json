@@ -16,6 +16,15 @@
       "body": "support.wphoto@gmail.com\n\nIf you have a feedback or confusion on Ataraxia.",
       "publishedAt": "2026-12-02T23:17:22Z",
       "dismissible": true
+    },
+    {
+      "id": "2026-12-19-enjoy-the-new-look",
+      "type": "release",
+      "title": "Enjoy the new look!",
+      "body": "Enjoy V1.11.0 Redesign!",
+      "publishedAt": "2026-12-19T07:30:19Z",
+      "minimumVersion": "1.10.5",
+      "dismissible": true
     }
   ]
 }
